@@ -7,7 +7,7 @@ Clean and prepare raw data for analysis.
 - Data loading
 - Missing value handling
 - Duplicate removal
-- Feature engineering
+- Feature engineering.
 
 ## Outputs
 - Cleaned dataset

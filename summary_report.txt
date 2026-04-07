@@ -1,6 +1,6 @@
 DATA QUALITY REPORT
 
-- Missing Values handled using forward fill
+- Missing Values handled using forward fill 
 - Duplicates removed
 - Column names standardized 
 - Age feature created

@@ -1,4 +1,4 @@
-customer_id,date_of_birth,purchase_amount,age
+customer_id,date_of_birth,purchase_amount,age 
 1,2000-01-01,250.5,25
 2,1995-05-12,250.5,30
 2,1995-05-12,300.0,30
